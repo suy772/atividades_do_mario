@@ -1,0 +1,2 @@
+num = int(input("Insira o número: "))
+print(num, num * 11, num * 1111)
